@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "BD EAU Manager",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\server.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "BD_EAU_HOST": "0.0.0.0",
+        "BD_EAU_PORT": "8765"
+      }
+    }
+  ]
+}
